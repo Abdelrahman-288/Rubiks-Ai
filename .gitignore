@@ -1,0 +1,35 @@
+# Node / frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Python / backend
+backend/.venv/
+backend/__pycache__/
+backend/**/__pycache__/
+backend/.pytest_cache/
+*.pyc
+
+# Env files — never commit real secrets
+.env
+frontend/.env
+backend/.env
+!.env.example
+!frontend/.env.example
+!backend/.env.example
+
+# ML artifacts (large, regenerable)
+data/raw/*
+data/processed/*
+data/splits/*
+!data/**/.gitkeep
+models/**/*.onnx
+models/**/*.pt
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Logs
+*.log
